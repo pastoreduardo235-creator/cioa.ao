@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>CIOA 2026</title>
+  <link rel="icon" href="images/icon.webp" type="image/gif" sizes="16x16">
+  <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" >
+  <meta content="Dentia — Dentist & Dental Clinic Website Template" name="description" >
+  <meta content="" name="keywords" >
+  <meta content="" name="author" >
+  <!-- CSS Files
+  ================================================== -->
+  <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap">
+  <link href="css/plugins.css" rel="stylesheet" type="text/css" >
+  <link href="css/swiper.css" rel="stylesheet" type="text/css" >
+  <link href="css/style.css" rel="stylesheet" type="text/css" >
+  <!-- color scheme -->
+  <link id="colors" href="css/colors/scheme-01.css" rel="stylesheet" type="text/css" >
+
+</head>
+
+<body>
+    <div id="wrapper">
+        <a href="#" id="back-to-top"></a>
+
+        <!-- preloader begin -->
+        <div id="de-loader"></div>
+        <!-- preloader end -->
+
+        <!-- header begin -->
+        <header class="transparent header-light">
+          <div class="container">
+              <div class="row">
+                  <div class="col-md-12">
+                      <div style="border-bottom: 1px solid #597d93;" class="de-flex sm-pt10">
+                          <div class="de-flex-col">
+                              <!-- logo begin -->
+                              <div id="logo">
+                                  <a href="index.html">
+                                    <img class="logo-main" src="images/Logo_CIOA.png" alt="" >
+                                      <img class="logo-scroll" src="images/Logo_CIOA.png" alt="" >
+                                      <img class="logo-mobile" src="images/Logo_CIOA_white.png" alt="" >
+                                  </a>
+                              </div>
+                              <!-- logo end -->
+                          </div>
+                          <div class="de-flex-col header-col-mid">
+                              <!-- mainemenu begin -->
+                              <ul id="mainmenu">
+                                  <li><a class="menu-item" href="index.html">Home</a>
+                                      <ul>
+                                          <li><a href="i">Pagina Inicial</a></li>  <!-- ndex.html -->
+                                      </ul>
+                                  </li>
+                                  <li><a class="menu-item" href="services.html">Congresso</a>
+                                      <ul>
+                                          <li><a href="">Sobre</a></li> <!-- service-general-dentistry.html -->
+                                          <li><a href="">Local</a></li> <!-- service-cosmetic-dentistry.html -->
+                                        <!--   <li><a href="service-pediatric-dentistry.html">Pediatric Dentistry</a></li>
+                                          <li><a href="service-restorative-dentistry.html">Restorative Dentistry</a></li>
+                                          <li><a href="service-preventive-dentistry.html">Preventive Dentistry</a></li>
+                                          <li><a href="service-orthodontics.html">Orthodontics</a></li>
+                                          <li><a href="services.html">All Services</a></li> -->
+                                      </ul>
+                                  </li>
+                                  <li><a class="menu-item" href="dentists.html">Dentists</a></li>
+                                  <li><a class="" href="#">Programa Científico </a>
+                                      <ul>
+                                          <li><a href="#">PALESTRANTRANTES</a></li>
+                                          <!-- <li><a href="faq.html">FAQ</a></li>
+                                          <li><a href="gallery.html">Gallery</a></li>
+                                          <li><a href="testimonials.html">Testemunhos</a></li> -->
+                                      </ul>
+                                  </li>
+                                  <li><a class="" href="blog.html">Ingressos</a></li> <!-- blog.html  -->
+                                  <li><a class="" href="contact.html">Contactos</a></li> <!-- contact.html -->
+                              </ul>
+                              <!-- mainmenu end -->
+                          </div>
+                          <div class="de-flex-col">
+                              <div class="menu_side_area">
+                                  <a href="" class="btn-main fx-slide"><span>Agendar consulta</span></a>  <!-- booking.html -->
+                                  <span id="menu-btn"></span>
+                              </div>
+
+                              <div id="btn-extra">
+                                  <span></span>
+                                  <span></span>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </header>
+        <!-- header end -->
+        <!-- content begin -->
+        <div class="no-bottom no-top" id="content">
+
+            <div id="top"></div>
+
+            <section id="subheader" class="bg-color-op-1 text-center">
+              <section class="bg-color text-light pt-50 pb-50">
+                  <div class="container">
+                      <div class="row g-4 align-items-center">
+                          <div class="col-md-9">
+                              <h3 class="mb-0 fs-32">Pronto para agendar sua consulta?</h3>
+                              <p class="mb-0">Entre em contato conosco hoje mesmo para agendar sua consulta e dar o primeiro passo rumo a um sorriso mais saudável.</p>
+                          </div>
+                          <div class="col-lg-3 text-lg-end">
+                              <a class="btn-main fx-slide btn-line" href="booking.html"><span>Agende em baixo</span></a>
+                          </div>
+                      </div>
+                  </div>
+              </section>
+            </section>
+
+<style>
+@media (min-width: 768px) {
+  .col-md-9 {
+    text-align: left;
+  }
+}
+</style>
+
+
+            <section>
+                <div class="container relative z-2">
+                    <div class="row g-4 gx-5 justify-content-between">
+
+                        <div class="col-lg-6">
+                            <div class="relative">
+                                <div id="success_message_col" class='success p-40 h-100'>
+                                    <h3>Obrigado pelo seu pedido.</h3>
+                                    <p>Recebemos sua solicitação e a processaremos em breve. Clique no botão abaixo se desejar fazer outro pedido.</p>
+                                    <a class="btn-main" href="booking.html">Re-order</a>
+                                </div>
+
+                                <form name="bookingForm" id="booking_form" method="post" action="booking.php">
+
+                                    <div class="row g-4">
+                                        <div class="col-lg-12">
+                                            <h3 class="mb-3"><i class="fa fa-envelope-o id-color me-2"></i> Agende sua consulta</h3>
+                                            <p>Agende sua consulta hoje mesmo para receber atendimento odontológico especializado e personalizado. Sorrisos saudáveis ​​e bonitos começam com um passo simples: agende agora!</p>
+                                            <div class="relative">
+                                                <select name="service" id="service" class="form-control">
+                                                    <option disabled selected value>Selecione o serviço</option>
+                                                    <option value="General Dentistry">Odontologia Geral</option>
+                                                    <option value="Cosmetic Dentistry">Odontologia Estética</option>
+                                                    <option value="Pediatric Dentistry">Odontopediatria</option>
+                                                    <option value="Restorative Dentistry">Odontologia Restauradora</option>
+                                                    <option value="Preventive Dentistry">Odontologia Preventiva</option>
+                                                    <option value="Orthodontics">Ortodontia</option>
+                                                </select>
+                                                <i class="absolute top-0 end-0 id-color pt-3 pe-3 icofont-simple-down"></i>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-6">
+                                            <div id="date" class="relative input-group date" data-date-format="mm-dd-yyyy">
+                                                <i class="absolute top-0 end-0 id-color pt-3 pe-3 icofont-calendar"></i>
+                                                <input class="form-control" value="Select Date" name="date" type="text" >
+                                                <span class="input-group-addon"><i class="glyphicon glyphicon-calendar"></i></span>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-6">
+                                            <div class="relative">
+                                                <select name="time" id="time" class="form-control">
+                                                    <option disabled selected value>Selecione a hora</option>
+                                                    <option value="10:00">10:00</option>
+                                                    <option value="11:00">11:00</option>
+                                                    <option value="12:00">12:00</option>
+                                                    <option value="13:00">13:00</option>
+                                                    <option value="14:00">14:00</option>
+                                                    <option value="15:00">15:00</option>
+                                                    <option value="16:00">16:00</option>
+                                                    <option value="17:00">17:00</option>
+                                                    <option value="18:00">18:00</option>
+                                                    <option value="19:00">19:00</option>
+                                                    <option value="20:00">20:00</option>
+                                                </select>
+                                                <i class="absolute top-0 end-0 id-color pt-3 pe-3 icofont-simple-down"></i>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-4">
+                                            <input type="text" name="name" id="name" placeholder="Name" class="form-control" placeholder="" required>
+                                        </div>
+
+                                        <div class="col-lg-4">
+                                            <input type="text" name="email" id="email" placeholder="Email" class="form-control" placeholder="" required>
+                                        </div>
+
+                                        <div class="col-lg-4">
+                                            <input type="text" name="phone" id="phone" placeholder="Phone" class="form-control" placeholder="" required>
+                                        </div>
+
+                                        <div class="col-lg-12">
+                                            <textarea name="message" id="message" class="form-control" placeholder="Message"></textarea>
+                                        </div>
+
+                                        <div class="col-lg-12">
+                                            <div id='submit'>
+                                                <input type='submit' id='send_message' value='Send Appointment' class="btn-main">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="error_message" class='error'>
+                                        Desculpe, ocorreu um erro ao enviar seu formulário.
+                                    </div>
+
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="h-100 rounded-1 relative" data-bgimage="url(images/misc/Banner-Agendamento.jpg) center">
+                                <div class="bg-blur text-light shadow-1 abs start-10 bottom-10 p-4 rounded-1 overflow-hidden z-2" data-wow-delay=".5s">
+                                    <div class="d-flex justify-content-center">
+                                        <i class="fs-60 text-white icon_clock"></i>
+                                        <div class="ms-3">
+                                            <h4 class="mb-0">Horário de funcionamento</h4>
+                                            Seg a Sábado 08:00 - 20:00
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+        </div>
+        <!-- content end -->
+
+        <!-- footer begin -->
+        <footer class="section-dark">
+            <div class="container">
+                <div class="row gx-5">
+                    <div class="col-lg-4 col-sm-6">
+                        <img src="images/Logo_CIOA_white.png" class="logo-footer" alt="" >
+                        <div class="spacer-20"></div>
+                        <p>O Congresso Internacional de Odontologia de Angola (CIOA) é o maior
+encontro científico e profissional do setor odontológico em Angola, reunindo
+especialistas nacionais e internacionais, instituições de ensino, empresas e
+entidades reguladoras do setor da saúde oral.</p>
+
+                        <div class="social-icons mb-sm-30">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-12 order-lg-1 order-sm-2">
+                        <div class="row">
+                            <div class="col-lg-6 col-sm-6">
+                                <div class="widget">
+                                    <h5>Empresa</h5>
+                                    <ul>
+                                        <li><a href="#">Home</a></li>
+                                        <li><a href="#">Nossos serviços</a></li>
+                                        <li><a href="#">GalerIA</a></li>
+                                        <li><a href="#">Sobre Nós</a></li>
+                                        <li><a href="#">Ingressos</a></li>
+                                        <li><a href="#">Contacto</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-sm-6">
+                                <div class="widget">
+                                    <h5>Nossos serviços</h5>
+                                    <ul>
+                                        <li><a href="#">Odontologia Geral</a></li>
+                                        <li><a href="#">Odontologia Estética</a></li>
+                                        <li><a href="#">Odontopediatria</a></li>
+                                        <li><a href="#">Odontologia Restauradora</a></li>
+                                        <li><a href="#">Odontologia Preventiva</a></li>
+                                        <li><a href="#">Ortodontia</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 order-lg-2 order-sm-1">
+                        <div class="widget">
+                            <h5>Contate-nos</h5>
+                            <div class="fw-bold text-white"><i class="icofont-location-pin me-2 id-color"></i>Localização da clínica</div>
+                            Bº Maianga, Luanda-Angola
+
+                            <div class="spacer-20"></div>
+
+                            <div class="fw-bold text-white"><i class="icofont-phone me-2 id-color"></i>Contacte-nos</div>
+                            +244 922684432
+
+                            <div class="spacer-20"></div>
+
+                            <div class="fw-bold text-white"><i class="icofont-envelope me-2 id-color"></i>Nos envie Mensagem</div>
+                            contact@cioa.ao
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="subfooter">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="de-flex">
+                                <div class="de-flex-col">
+                                    Copyright 2025 - StickONE Designer
+                                </div>
+                                <ul class="menu-simple">
+                                    <li><a href="#">Terms &amp; Conditions</a></li>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- footer end -->
+    </div>
+
+<style>
+.dropdown-menu {
+  min-width: 11rem;
+  padding: 28px;
+  font-size: 1.2rem;
+}
+.bg-color-op-1 {
+  background: rgba(255, 255, 255, 0.1);
+    background-repeat: repeat;
+    background-size: auto;
+}
+</style>
+    <div id="extra-wrap" class="text-light">
+        <div id="btn-close">
+            <span></span>
+            <span></span>
+        </div>
+
+        <div id="extra-content">
+            <img src="images/logo-white.webp" class="w-150px" alt="">
+
+            <div class="spacer-30-line"></div>
+
+            <h5>Our Services</h5>
+            <ul class="ul-check">
+                <li><a href="service-general-dentistry.html">General Dentistry</a></li>
+                <li><a href="service-cosmetic-dentistry.html">Cosmetic Dentistry</a></li>
+                <li><a href="service-pediatric-dentistry.html">Pediatric Dentistry</a></li>
+                <li><a href="service-restorative-dentistry.html">Restorative Dentistry</a></li>
+                <li><a href="service-preventive-dentistry.html">Preventive Dentistry</a></li>
+                <li><a href="service-orthodontics.html">Orthodontics</a></li>
+            </ul>
+
+            <div class="spacer-30-line"></div>
+
+            <h5>Contact Us</h5>
+            <div><i class="icofont-clock-time me-2 op-5"></i>Monday - Friday 08.00 - 18.00</div>
+            <div><i class="icofont-location-pin me-2 op-5"></i>100 S Main St, New York, </div>
+            <div><i class="icofont-envelope me-2 op-5"></i>contact@dentiacare.com </div>
+
+            <div class="spacer-30-line"></div>
+
+            <h5>About Us</h5>
+            <p>At Dentia, we’re dedicated to providing high-quality, personalized dental care for patients of all ages. Our skilled team uses the latest technology to ensure comfortable, efficient treatments and beautiful, healthy smiles for life.</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Javascript Files
+    ================================================== -->
+    <script src="js/plugins.js"></script>
+    <script src="js/designesia.js"></script>
+    <script src="js/validation-booking.js"></script>
+
+    <!-- datepicker begin -->
+    <script>
+        $(function () {
+          $("#date").datepicker({
+                autoclose: true,
+                todayHighlight: true
+          }).datepicker('update', new Date());
+        });
+
+    </script>
+    <!-- datepicker close -->
+
+</body>
+
+</html>
